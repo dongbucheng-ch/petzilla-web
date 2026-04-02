@@ -1,0 +1,19 @@
+<svg width="720" height="860" viewBox="0 0 720 860" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Cat illustration placeholder</title>
+  <desc id="desc">Soft gradient card with cat silhouette for hero section</desc>
+  <rect width="720" height="860" rx="32" fill="url(#bg)"/>
+  <circle cx="360" cy="370" r="170" fill="#FFF7F3"/>
+  <path d="M263 244L298 159L349 245" fill="#FFF7F3"/>
+  <path d="M456 244L421 159L370 245" fill="#FFF7F3"/>
+  <ellipse cx="325" cy="355" rx="12" ry="18" fill="#F2B8A2"/>
+  <ellipse cx="395" cy="355" rx="12" ry="18" fill="#F2B8A2"/>
+  <ellipse cx="360" cy="410" rx="24" ry="15" fill="#FFB88F"/>
+  <path d="M286 456C328 507 392 507 434 456V615C434 653 403 684 365 684H355C317 684 286 653 286 615V456Z" fill="#FFF7F3"/>
+  <path d="M478 569C523 587 553 616 565 661" stroke="#F59B75" stroke-width="14" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="720" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFECE3"/>
+      <stop offset="1" stop-color="#FFF8F5"/>
+    </linearGradient>
+  </defs>
+</svg>
